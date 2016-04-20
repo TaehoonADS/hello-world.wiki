@@ -1,1 +1,2 @@
-first slider 
+first slider !
+more info 
